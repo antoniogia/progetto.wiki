@@ -2,7 +2,7 @@ APPLICAZIONE CONCETTI VISTI A LEZIONE DI GPOI AD UN PROGETTO DI SVILUPPO DI SOFT
 
 Gli studenti possono prendere visione della documentazione prodotta per questo progetto e replicarli per il loro progetto di esame di maturita'
 
-La sezione [PIANIFICAZIONE](https://github.com/antoniogia/progetto/wiki/PIANIFICAZIONE) raccoglie i documenti generati per la gestione del progetto
+La sezione [PIANIFICAZIONE](https://github.com/antoniogia/progetto/wiki/pianificazione-progetto) raccoglie i documenti generati per la gestione del progetto
 
 Le [SLIDEs](https://github.com/antoniogia/progetto/wiki/SLIDEs) della presentazione del progetto danno una panoramica degli strumenti utilizzati e della sequenza eseguita per la pianificazione/esecuzione del progetto.
 
