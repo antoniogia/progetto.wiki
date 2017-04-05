@@ -1,4 +1,4 @@
-Questa sezione e' usata per elencare le esigenze dell'utente (SPECIFICHE ESTERNE) e le scelte degli strumenti di realizzazione (SPECIFICHE INTERNE).
+Questa sezione e' usata per elencare le esigenze dell'utente (SPECIFICHE ESTERNE o Requisiti Funzionali) e le scelte degli strumenti di realizzazione (SPECIFICHE INTERNE o Requisiti non funzionali e tecnologici).
 
 ## SPECIFICHE ESTERNE
 * app connette tutti gli utenti senza distinzione (basta aprire l'app per entrare nella chat)
