@@ -2,4 +2,4 @@
 * DIAGRAMMA DI GANTT
 * RETICOLO DI PERT
 * [ANALISI ESIGENZE](https://github.com/antoniogia/progetto/wiki/ANALISI-ESIGENZE)
-* P.I.D.
+* P.I.D. (Project Charter)
