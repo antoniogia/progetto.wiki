@@ -1,3 +1,15 @@
+# Modello di gestione
+* Per questo progetto abbiamo usato un modello di gestione linerare (le fasi avvengono una dopo l'altra e la fase precednte deve essere completata prima di iniziare la seguente)
+* Ogni fase e' solitamente composta da piu' sotto-fasi
+* generalmente ogni fase/sotto-fase genera uno o piu' documenti come risultato
+
+## Convenzioni
+* Le fasi sono numerate (N.), le sotto-fasi sono numerate e contengono la numerazione della fase genitore (N.m.)
+* Ogni fase e' identificata da un titolo a finaco del titolo il simbolo "-->" indica che genera uno o + documenti 
+* A destra del simbolo "-->" e' la lista dei documenti che generara con il simbolo "+" tra i vari documenti
+
+## FASI
+
 1. ANALISI ESIGENZE --> OFFERTA CLIENTE + verifica MILE STONE
 
 1.1. compilazione esigenze cliente --> SPECIFICHE ESTERNE --> Obiettivo per chi realizza
