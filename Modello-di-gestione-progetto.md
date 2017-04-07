@@ -47,8 +47,10 @@
 
 5. Rilascio --> Istruzioni + verifica MILE STONE
 
-5.1. Generazione Istruzioni di installazione
+5.1. Generazione Istruzioni di installazione 
 
 5.2. Generazione Manuale Uso
+
+5.2.1 Esempio di funzionamento
 
 6. Manutenzione (non applicabile a questo progetto)
