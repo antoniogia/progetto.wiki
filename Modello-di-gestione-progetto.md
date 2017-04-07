@@ -1,4 +1,3 @@
-# Modello di gestione
 * Per questo progetto abbiamo usato un modello di gestione linerare (le fasi avvengono una dopo l'altra e la fase precednte deve essere completata prima di iniziare la seguente)
 * Ogni fase e' solitamente composta da piu' sotto-fasi
 * generalmente ogni fase/sotto-fase genera uno o piu' documenti come risultato
