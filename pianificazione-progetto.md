@@ -3,3 +3,4 @@
 * RETICOLO DI PERT
 * [ANALISI ESIGENZE](https://github.com/antoniogia/progetto/wiki/ANALISI-ESIGENZE)
 * P.I.D. (Project Charter)
+* Architettura di rete
