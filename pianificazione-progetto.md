@@ -1,5 +1,5 @@
 * [WBS](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/WBS.pdf)
-* DIAGRAMMA DI GANTT
+* [DIAGRAMMA DI GANTT](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/gantt.pdf)
 * [RETICOLO DI PERT](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/Perth.pdf)
 * [ANALISI ESIGENZE](https://github.com/antoniogia/progetto/wiki/ANALISI-ESIGENZE)
 * P.I.D. (Project Charter)
