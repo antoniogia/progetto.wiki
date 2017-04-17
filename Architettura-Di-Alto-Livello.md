@@ -3,6 +3,7 @@ Gli elementi principali   che vanno a comporre la chat sono:
 *	Un’area che ci permette di fare l’accesso, e di inserire il nickname;
 *	Un’area che ci permette di inserire il testo e comunicare con il resto della “comunità” quindi in quell’area tutti gli utenti possono inserire il testo;
 *	Un’area dedicata al salvataggio che ci permetta visualizzare i messaggi;
+
 Tutte le attività per la realizzazione dell’applicazione si svolgeranno su App Inventor il sistema nel suo complesso si divide in 3 finestre principali:
 
 *	l’editor delle viste(Designer);
