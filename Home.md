@@ -2,7 +2,10 @@
 
 Gli studenti possono prendere visione della documentazione prodotta per questo progetto e replicarli per il loro progetto di esame di maturita'
 
-La sezione [PIANIFICAZIONE](https://github.com/antoniogia/progetto/wiki/pianificazione-progetto) raccoglie i documenti generati per la gestione del progetto
+Le macro fasi del progetto hanno ognuna fase ha una pagina WIKI principale dedicata che eventualmente con links ad altre pagine WIKI:
+[PIANIFICAZIONE](https://github.com/antoniogia/progetto/wiki/pianificazione-progetto) --> [PROGETTAZIONE] -->
+ [REALIZZAZIONE]() --> [TEST/COLLAUDO]() --> [RILASCIO]()
+
 
 Le [SLIDEs](https://docs.google.com/a/jcmaxwell.it/presentation/d/1jG1YNxNdFBp5KYeOEPoMZfWikfJL0B5Z34bHmmHkHvU/edit?usp=sharing) della presentazione del progetto danno una panoramica degli strumenti utilizzati e della sequenza eseguita per la pianificazione/esecuzione del progetto.
 
