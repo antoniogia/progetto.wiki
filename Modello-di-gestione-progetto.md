@@ -9,7 +9,7 @@
 
 ## FASI
 
-1. ANALISI ESIGENZE --> OFFERTA CLIENTE + verifica MILE STONE
+1. ANALISI ESIGENZE --> P.I.D. + OFFERTA CLIENTE + verifica MILE STONE
 
 1.1. compilazione esigenze cliente --> SPECIFICHE ESTERNE --> Obiettivo per chi realizza
 
