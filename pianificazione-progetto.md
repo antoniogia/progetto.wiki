@@ -2,6 +2,6 @@
 * [DIAGRAMMA DI GANTT](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/GANTT.pdf)
 * [RETICOLO DI PERT](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/Perth.pdf)
 * [ANALISI ESIGENZE](https://github.com/antoniogia/progetto/wiki/ANALISI-ESIGENZE)
-* P.I.D. (Project Charter)
+* [P.I.D. (Project Charter)](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/Pid.pdf)
 * [Architettura](https://github.com/antoniogia/progetto/wiki/Architettura-Di-Alto-Livello)
 * [Risorse](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/RISORSE.pdf)
