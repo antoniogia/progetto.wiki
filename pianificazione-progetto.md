@@ -1,4 +1,4 @@
-* [WBS](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/WBS.pdf)
+* [WBS](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/Wbs.pdf)
 * [DIAGRAMMA DI GANTT](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/GANTT.pdf)
 * [RETICOLO DI PERT](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/Perth.pdf)
 * [ANALISI ESIGENZE](https://github.com/antoniogia/progetto/wiki/ANALISI-ESIGENZE)
