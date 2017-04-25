@@ -22,6 +22,6 @@ La descrizione del [MODELLO](https://github.com/antoniogia/progetto/wiki/Modello
 
 Le [SLIDEs](https://docs.google.com/a/jcmaxwell.it/presentation/d/1jG1YNxNdFBp5KYeOEPoMZfWikfJL0B5Z34bHmmHkHvU/edit?usp=sharing) della presentazione del progetto danno una panoramica degli strumenti utilizzati e della sequenza eseguita per la pianificazione/esecuzione del progetto.
 
-[Project Libre](http://www.projectlibre.com/) e' lo strumento software usato per la generazione dei diagrammi (WBS, GANTT e PERT) e per tenere sotto controllo l'evoluzione del progetto. Per una overview di come usare Project Libre e' disponibile sotto forma di [SLIDEs]() che verranno presentate dal Prof. Antonio Giannotta
+[Project Libre](http://www.projectlibre.com/) e' lo strumento software usato per la generazione dei diagrammi (WBS, GANTT e PERT) e per tenere sotto controllo l'evoluzione del progetto. Per una overview di come usare Project Libre e' disponibile sotto forma di [SLIDEs](https://docs.google.com/presentation/d/1hIoUuzUoaLUt_R-VpJ-PYbU87iMbGhTvyGl_ipswv74/edit#slide=id.p11) 
 
 Per qualsiasi domanda sentitevi liberi di contattare il Prof. Antonio Giannotta
