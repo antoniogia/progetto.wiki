@@ -51,6 +51,6 @@
 
 5.2. Generazione Manuale Uso
 
-5.2.1 Esempio di funzionamento
+5.3 Esempio di funzionamento
 
 6. Manutenzione (non applicabile a questo progetto)
