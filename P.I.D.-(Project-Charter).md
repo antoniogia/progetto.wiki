@@ -1,4 +1,4 @@
-Introduzione
+****Introduzione
 Il presente documento di pianificazione tratta della gestione di un progetto per la realizzazione di un'applicazione client-server di chat. La scelta di questo progetto è avvenuta sotto suggerimento dei professori Palitto (TPSIT), Giannotta (TPSIT e GPOI) e Di Matteo (GPOI) per poter applicare, a livello didattico, le metodologie del Project Management studiate a lezione di GPOI, ad un progetto informatico, da parte degli alunni delle classi 5^. Saranno descritti nei prossimi capitoli gli obiettivi del progetto, l' ambito in cui è collocato,gli stakeholder coinvolti, i vincoli di progetto, gli aspetti economici e di rischio per poterne valutare la fattibilità.Si proseguirà quindi con la gestione delle attività, con le tempistiche di svolgimento,la stima e l'allocazione delle risorse e i metodi di controllo previsti.
 
 Obiettivi
