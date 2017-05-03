@@ -25,8 +25,19 @@ Lo scopo della progettazione sarà quello di soddisfare il maggior numero possib
 
 # Procedure e Metodi
 
-E' stato scelto come metodo di progetto e sviluppo del sistema, il modello definito "A Cascata". In tale modello lo sviluppo è strutturato in fasi sequenziali, gli output di ognuna delle quali è l'input per la successiva; ogni fase è opportunamente documentata .Si inizierà con la fase di Analisi che, attraverso l'individuazione e la definizione  dei requisiti richiesti dal cliente, si tradurrà nelle funzionalità che il sistema deve supportare. A partire da queste ultime si inizierà con la progettazione del'architettura logica e fisica del sistema e quindi alla stesura del codice e alla effettuazione dei test di collaudo nelle fasi di Implementazione e Collaudo. Il ciclo  prosegue con la fase di  Rilascio in cui si installerà il sistema funzionante e si concluderà con la Revisione Finale,in cui ci sarà la chiusura amministrativa, la valutazione dei risultati e dell'esperienza maturata.
-Il punto cardine su cui sarà incentrata l'Analisi è la WBS (WORK BREAKDOWN STRUCTURE)[(link WBS Table)](https://github.com/antoniogia/progetto/blob/master/WBS_Table1.pdf), da essa si svilupperà la valutazione del progetto in termini economici e di rischio. La pianificazione sarà effettuata a partire dall'analisi del percorso del cammino critico, costruendo il diagramma di [Gantt](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/gant.pdf), sarà inoltre utilizzato il metodo Program Evaluation and Review Technique [(PERT)](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/pert.pdf) per la definizione dei legami logici tra le attività. Il progetto si riterrà concluso con la produzione del software funzionante cioè con l'implementazione effettiva del sistema,non verranno considerati sviluppi futuri, integrazioni al sistema,fasi di manutenzione del sistema, in quanto ciò non rientra negli obiettivi del management.
+E' stato scelto come metodo di progetto e sviluppo del sistema, il modello definito "A Cascata". 
+
+In tale modello lo sviluppo è strutturato in fasi sequenziali, gli output di ognuna delle quali è l'input per la successiva; ogni fase è opportunamente documentata .
+
+Si inizierà con la fase di Analisi che, attraverso l'individuazione e la definizione  dei requisiti richiesti dal cliente, si tradurrà nelle funzionalità che il sistema deve supportare. 
+
+A partire da queste ultime si inizierà con la progettazione del'architettura logica e fisica del sistema e quindi alla stesura del codice e alla effettuazione dei test di collaudo nelle fasi di Implementazione e Collaudo. Il ciclo  prosegue con la fase di  Rilascio in cui si installerà il sistema funzionante e si concluderà con la Revisione Finale,in cui ci sarà la chiusura amministrativa, la valutazione dei risultati e dell'esperienza maturata.
+
+Il punto cardine su cui sarà incentrata l'Analisi è la [WBS](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/wbs.pdf) (WORK BREAKDOWN STRUCTURE) con la tabella annessa [WBS Table](https://github.com/antoniogia/progetto/blob/master/WBS_Table1.pdf), da essa si svilupperà la valutazione del progetto in termini economici e di rischio. 
+
+La pianificazione sarà effettuata a partire dall'analisi del percorso del cammino critico, costruendo il diagramma di [Gantt](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/Gantt.pdf), sarà inoltre utilizzato il metodo Program Evaluation and Review Technique ([PERT](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/pert.pdf)) per la definizione dei legami logici tra le attività. 
+
+Il progetto si riterrà concluso con la produzione del software funzionante cioè con l'implementazione effettiva del sistema,non verranno considerati sviluppi futuri, integrazioni al sistema,fasi di manutenzione del sistema, in quanto ciò non rientra negli obiettivi del management.
 
 # Valutazione Economica
 
