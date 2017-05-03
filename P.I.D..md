@@ -35,7 +35,7 @@ A partire da queste ultime si inizierà con la progettazione del'architettura lo
 
 Il punto cardine su cui sarà incentrata l'Analisi è la [WBS](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/wbs.pdf) (WORK BREAKDOWN STRUCTURE) con la tabella annessa [WBS Table](https://github.com/antoniogia/progetto/blob/master/WBS_Table1.pdf), da essa si svilupperà la valutazione del progetto in termini economici e di rischio. 
 
-La pianificazione sarà effettuata a partire dall'analisi del percorso del cammino critico, costruendo il diagramma di [Gantt](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/Gantt.pdf), sarà inoltre utilizzato il metodo Program Evaluation and Review Technique ([PERT](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/pert.pdf)) per la definizione dei legami logici tra le attività. 
+La pianificazione sarà effettuata a partire dall'analisi del percorso del cammino critico, costruendo il diagramma di [Gantt](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/Gantt.pdf), sarà inoltre utilizzato il metodo [PERT](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/pert.pdf)(Program Evaluation and Review Technique) per la definizione dei legami logici tra le attività. 
 
 Il progetto si riterrà concluso con la produzione del software funzionante cioè con l'implementazione effettiva del sistema,non verranno considerati sviluppi futuri, integrazioni al sistema,fasi di manutenzione del sistema, in quanto ciò non rientra negli obiettivi del management.
 
