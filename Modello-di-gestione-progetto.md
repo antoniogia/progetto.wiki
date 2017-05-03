@@ -33,7 +33,7 @@
 
 1.1.5.5. Matrice delle Responsabilita'
 
-1.2. PROGETTAZIONE di dettaglio --> Documeto di Progettazione Esecutiva + verifica MILE STONE
+1.2. PROGETTAZIONE di dettaglio --> Documento di Progettazione Esecutiva + verifica MILE STONE
 
 1.2.1. scomposizione in moduli elementari (Archittettura di dettaglio [funzioni e interfaccie tra moduli])
 
