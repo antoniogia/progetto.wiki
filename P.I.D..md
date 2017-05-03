@@ -18,10 +18,19 @@ Per la realizzazione del progetto è previsto dal management un vincolo a livell
 
 # Stakeholder
 
-Rilevare gli stakeholder è l'elemento fondamentale per poter approcciare il problema del rilevamento dei requisiti perchè non è solo l'utilizzatore finale che viene influenzato dall'introduzione di una nuova tecnologia. Lo stakeholder è una persona, un gruppo, un ente ecc. che è interessata al successo o al fallimento del progetto. Possiamo distinguere tra 
-•	Stakeholder primari : chi effettivamente usa il sistema (utenti finali)
+Rilevare gli stakeholder è l'elemento fondamentale per poter approcciare il problema del rilevamento dei requisiti perchè non è solo l'utilizzatore finale che viene influenzato dall'introduzione di una nuova tecnologia.
+Lo stakeholder è una persona, un gruppo, un ente ecc. che è interessata al successo o al fallimento del progetto.
+ Possiamo distinguere tra : 
+
+•	Stakeholder primari : chi effettivamente usa il sistema (utenti finali);
+
 •	Stakeholder secondari: chi è influenzato direttamente dal successo o dal fallimento del progetto ( Project manager,persone coinvolte nella progettazione e manutenzione del sistema; interessate per esempio ad una riduzione dei tempi di lavoro).
-Lo scopo della progettazione sarà quello di soddisfare il maggior numero possibile degli interessati e nel caso si presentassero situazioni di conflitto si darà priorità  agli stakeholder di ordine più elevato. Non sono previsti quali stakeholder, soggetti sperimentali per l'uso del sistema in fase di rilascio. Sono individuati per tale progetto come Stakeholder primari il committente dell'applicazione di chat; come stakeholder secondari il Project manager, l'Analista, il tecnico sviluppatore software.
+
+Lo scopo della progettazione sarà quello di soddisfare il maggior numero possibile degli interessati e nel caso si presentassero situazioni di conflitto si darà priorità  agli stakeholder di ordine più elevato. 
+
+Non sono previsti quali stakeholder, soggetti sperimentali per l'uso del sistema in fase di rilascio. 
+
+Sono individuati per tale progetto come Stakeholder primari il committente dell'applicazione di chat, come stakeholder secondari il Project manager, l'Analista, il tecnico sviluppatore software.
 
 # Procedure e Metodi
 
