@@ -19,6 +19,7 @@ Per la realizzazione del progetto è previsto dal management un vincolo a livell
 # Stakeholder
 
 Rilevare gli stakeholder è l'elemento fondamentale per poter approcciare il problema del rilevamento dei requisiti perchè non è solo l'utilizzatore finale che viene influenzato dall'introduzione di una nuova tecnologia.
+
 Lo stakeholder è una persona, un gruppo, un ente ecc. che è interessata al successo o al fallimento del progetto.
  Possiamo distinguere tra : 
 
