@@ -56,6 +56,6 @@ Data la natura "sequenziale" del progetto, si è deciso di attuare un controllo 
 
 # Conclusioni
 
-il documento presentato mira ad analizzare e chiarire meglio la natura e le caratteristiche del progetto. Sono stati valutati diversi aspetti con diversi strumenti in maniera da fornire informazione importante per poter condurre a termine con successo il progetto, cioè di realizzarne gli obiettivi richiesti. Tuttavia per gli aspetti non trattati e per le eventuali situazioni di rischio non valutate, è il Project Manager che cercherà di risolvere i problemi eventualmente riscontrati
+Il documento presentato mira ad analizzare e chiarire meglio la natura e le caratteristiche del progetto. Sono stati valutati diversi aspetti con diversi strumenti in maniera da fornire informazione importante per poter condurre a termine con successo il progetto, cioè di realizzarne gli obiettivi richiesti. Tuttavia per gli aspetti non trattati e per le eventuali situazioni di rischio non valutate, è il Project Manager che cercherà di risolvere i problemi eventualmente riscontrati
 
 
