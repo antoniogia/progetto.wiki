@@ -5,3 +5,4 @@
 * [P.I.D. (Project Charter)](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/Pid.pdf)
 * [Architettura](https://github.com/antoniogia/progetto/wiki/Architettura-Di-Alto-Livello)
 * [Risorse](https://github.com/antoniogia/progetto/blob/master/DOCUMENTI_PIANIFICAZIONE/Risorse.pdf)
+* [Matrice delle responsabilità]()
