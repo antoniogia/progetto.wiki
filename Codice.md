@@ -1,6 +1,4 @@
-# Architettura di dettaglio (scomposizioni in blocchi)
-
-# 1.	Parte 
+#  1.	Parte 
 
 Ci permette di confrontare i due testi e vedere se è inserito il nome , se la casella di testo è vuota comparirà un messaggio che ci chiede l’inserimento del nome
 
