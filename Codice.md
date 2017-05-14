@@ -65,6 +65,8 @@ Ci permette  di aggiornare e settare i valori appena presi da internet.
 Ogni volta che salva un valore l’applicazione si congela poi si va a riabilitare il clock quindi prima va a salvare un testo e dopo salverà il nuovo testo.
 
 
+https://github.com/antoniogia/progetto/blob/master/parte%206.PNG
+
  
 
 
