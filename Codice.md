@@ -3,6 +3,8 @@
 # 1.	Parte 
 
 Ci permette di confrontare i due testi e vedere se è inserito il nome , se la casella di testo è vuota comparirà un messaggio che ci chiede l’inserimento del nome
+
+
 ![vvv](https://github.com/antoniogia/progetto/blob/master/parte%201.PNG)
 
 
@@ -14,6 +16,9 @@ Ci permette di confrontare i due testi e vedere se è inserito il nome , se la c
 # 2.	Parte
 
 Ci permette di salvare il nome con il testo inserito attraverso il tinyDB, si abiliterà il clock e la chat sarà pronta a partire.
+
+
+![](https://github.com/antoniogia/progetto/blob/master/parte%202.PNG)
 
 
  
