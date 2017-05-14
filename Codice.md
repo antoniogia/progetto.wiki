@@ -53,6 +53,9 @@ Ogni volta che va ad aggiornare andrà tramite il tinywebDB il tag del teso dell
 Ci permette  di aggiornare e settare i valori appena presi da internet.
 
 
+![](https://github.com/antoniogia/progetto/blob/master/parte%205.PNG)
+
+
  
 
 
