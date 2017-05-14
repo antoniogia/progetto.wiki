@@ -43,6 +43,9 @@ In questa casella andiamo a inizializzare il pulsante di invio se la casella di 
 # 4.	Parte 
 Ogni volta che va ad aggiornare andrà tramite il tinywebDB il tag del teso della chat.
 
+
+![](https://github.com/antoniogia/progetto/blob/master/parte4.PNG)
+
  
 
 # 5.	Parte
