@@ -31,7 +31,10 @@ Ci permette di salvare il nome con il testo inserito attraverso il tinyDB, si ab
 
 # 3.	Parte 
 
-In questa casella andiamo a inizializzare il pulsante di invio se la casella di testo non sarà vuota  invia il testo altrimenti se il ‘testo‘ è vuoto questo non viene inviato per evitare di ‘appesantire’ la chat, se non è vuoto si disabilità il clock e andrà a salvare il testo grazie al tinywebDB, con il tag testo chat, quindi inserirà il testo presente, sotto andrà ad aggiungere il nome del utente e il testo appena inserito, andando a svuotare la ‘ casella di testo ’. mentre sta salvandosi blocca il clock e quindi non permette di aggiornarsi per evitare di perdere delle informazioni.    
+In questa casella andiamo a inizializzare il pulsante di invio se la casella di testo non sarà vuota  invia il testo altrimenti se il ‘testo‘ è vuoto questo non viene inviato per evitare di ‘appesantire’ la chat, se non è vuoto si disabilità il clock e andrà a salvare il testo grazie al tinywebDB, con il tag testo chat, quindi inserirà il testo presente, sotto andrà ad aggiungere il nome del utente e il testo appena inserito, andando a svuotare la ‘ casella di testo ’. mentre sta salvandosi blocca il clock e quindi non permette di aggiornarsi per evitare di perdere delle informazioni.   
+
+
+![](https://github.com/antoniogia/progetto/blob/master/parte%203.PNG) 
 
 
   
