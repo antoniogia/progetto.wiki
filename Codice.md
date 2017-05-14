@@ -3,6 +3,7 @@
 # 1.	Parte 
 
 Ci permette di confrontare i due testi e vedere se è inserito il nome , se la casella di testo è vuota comparirà un messaggio che ci chiede l’inserimento del nome
+![vvv](https://github.com/antoniogia/progetto/blob/master/parte%201.PNG)
 
 
 
