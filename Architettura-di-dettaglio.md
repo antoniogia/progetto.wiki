@@ -1,1 +1,2 @@
-.
+# Architettura di dettaglio
+
